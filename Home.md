@@ -13,9 +13,7 @@ Ondas electromagnéticas. Relación entre la longitud de onda y el color. Espect
 
 Identificación de parches y generación de firmas espectrales.
 
-`video C_03:` 
-
-https://www.youtube.com/watch?v=r-UulUB_JTA
+`video C_03:` https://www.youtube.com/watch?v=r-UulUB_JTA
 
 
 # 4. Data acquisition
